@@ -1,0 +1,50 @@
+.managed-page section{scroll-margin-top:78px}
+.managed-hero{position:relative;padding-top:152px;background:radial-gradient(ellipse at 82% 0,rgba(201,244,91,.12),transparent 58%),var(--ink)}
+.managed-hero h1{max-width:970px;font-size:clamp(2.75rem,6.1vw,5.25rem);line-height:1.02;text-wrap:balance}
+.managed-hero p{max-width:700px;margin-top:24px;color:#c3cbc4;font-size:clamp(1rem,2vw,1.22rem)}
+.managed-title,.managed-faq h2{max-width:900px;margin-top:12px;font-size:clamp(2.15rem,4vw,3.8rem);line-height:1.05;text-wrap:balance}
+.managed-note{max-width:760px;margin-top:24px}
+.paper .managed-note{color:#4b554e}
+.soft .managed-note{color:#bec6bf}
+.managed-page .footer-copy{margin-top:12px}
+.managed-page .legal{color:#aab3ab}
+.managed-page .section-kicker,.managed-page .eyebrow{font-size:.875rem}
+.managed-page a:focus-visible,.managed-page button:focus-visible,.managed-page summary:focus-visible,.compare-wrap:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.plan-grid,.sector-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:36px}
+.plan-card,.sector-grid article{padding:clamp(20px,3vw,34px);border:1px solid #d4d7cb;border-radius:16px;background:#faf8f2}
+.plan-card{display:flex;flex-direction:column;gap:14px}
+.plan-card.recommended{background:#e8f3d4;border-color:#a1b77d}
+.plan-card h3,.sector-grid h3{font-size:clamp(1.375rem,2.2vw,1.85rem);line-height:1.15}
+.plan-card .plan-price{font:700 clamp(1.9rem,3vw,2.65rem)/1.1 var(--display)}
+.plan-price span{font:600 .875rem var(--body)}
+.plan-card a{margin-top:auto;padding-top:4px;font-weight:700;text-underline-offset:4px}
+.sector-grid p{margin-top:14px;color:#4b554e}
+.compare-wrap{margin-top:36px;overflow-x:auto;border:1px solid #d4d7cb;border-radius:12px;background:#faf8f2}
+.plan-table{width:100%;min-width:540px;border-collapse:collapse;font-size:.95rem}
+.plan-table caption,.plan-table th,.plan-table td{text-align:left;padding:14px 18px}
+.plan-table caption{font-weight:700;background:#e8f3d4}
+.plan-table tr+tr,.plan-table thead{border-bottom:1px solid #d4d7cb}
+.plan-table tbody tr:first-child{border-bottom:1px solid #d4d7cb}
+.plan-table th[scope="row"]{width:42%;font-weight:600}
+.module-list{margin-top:32px;border-top:1px solid var(--line)}
+.module-list div{display:grid;grid-template-columns:minmax(10rem,1fr) 2fr auto;gap:20px;padding:18px 0;border-bottom:1px solid var(--line)}
+.module-list dt,.module-list dd:last-child{font-weight:700}
+.module-list dd:last-child{color:var(--lime)}
+.module-list dd:first-of-type{color:#bec6bf}
+.case-visual{margin:28px 0 0;max-width:880px}
+.case-visual img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid #d4d7cb}
+.case-visual figcaption{margin-top:10px;color:#4b554e;font-size:.875rem}
+#aanvragen .form-note{font-size:.875rem;color:#b8c2bb}
+body:not(.managed-page) .hero-commercial-note{margin-top:16px;color:#c6ccc7;font-size:.875rem}
+.home-plan-strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:28px}
+.home-plan-strip article{padding:22px;border:1px solid rgba(16,20,18,.2);border-radius:14px;background:#faf8f2}
+.home-plan-strip h3{font-size:1.4rem}
+.home-plan-strip p{margin-top:6px;color:#424b45}
+.home-text-link{display:inline-block;margin-top:14px;color:inherit;font-weight:700;text-underline-offset:4px}
+.home-sector-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.home-sector-links a{padding:10px 14px;border:1px solid #565e57;border-radius:10px;color:var(--white);text-underline-offset:4px}
+.case-detail-link{margin-inline-start:16px}
+.home-demo-links{display:flex;flex-wrap:wrap;justify-content:center;gap:16px;padding:12px 24px 24px;background:var(--black)}
+.home-demo-links a{color:var(--grey-text);font-size:.875rem;text-underline-offset:4px}
+@media(max-width:900px){.managed-hero{padding-top:120px}.plan-grid,.sector-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:680px){.plan-grid,.sector-grid,.home-plan-strip{grid-template-columns:1fr}.module-list div{grid-template-columns:1fr auto;gap:6px 12px}.module-list dd:first-of-type{grid-column:1/-1;grid-row:2}.plan-table caption,.plan-table th,.plan-table td{padding:12px}.case-detail-link{margin-inline-start:0;margin-inline-end:16px}}

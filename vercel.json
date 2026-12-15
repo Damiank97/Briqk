@@ -11,16 +11,6 @@
       "permanent": true
     },
     {
-      "source": "/website-analyse.html",
-      "destination": "/website-analyse",
-      "permanent": true
-    },
-    {
-      "source": "/applicatie-ux-audit.html",
-      "destination": "/applicatie-ux-audit",
-      "permanent": true
-    },
-    {
       "source": "/automatisering.html",
       "destination": "/automatisering",
       "permanent": true
@@ -94,6 +84,56 @@
       "source": "/whatsapp-bot-bedrijf.html",
       "destination": "/whatsapp-bot-bedrijf",
       "permanent": true
+    },
+    {
+      "source": "/website-analyse",
+      "destination": "/website-check",
+      "permanent": true
+    },
+    {
+      "source": "/website-analyse.html",
+      "destination": "/website-check",
+      "permanent": true
+    },
+    {
+      "source": "/applicatie-ux-audit",
+      "destination": "/applicatie-check",
+      "permanent": true
+    },
+    {
+      "source": "/applicatie-ux-audit.html",
+      "destination": "/applicatie-check",
+      "permanent": true
+    },
+    {
+      "source": "/pakketten.html",
+      "destination": "/pakketten",
+      "permanent": true
+    },
+    {
+      "source": "/gratis-quickscan.html",
+      "destination": "/gratis-quickscan",
+      "permanent": true
+    },
+    {
+      "source": "/installateurs-en-klusbedrijven.html",
+      "destination": "/installateurs-en-klusbedrijven",
+      "permanent": true
+    },
+    {
+      "source": "/horeca-en-catering.html",
+      "destination": "/horeca-en-catering",
+      "permanent": true
+    },
+    {
+      "source": "/case-nijtec.html",
+      "destination": "/case/nijtec",
+      "permanent": true
+    },
+    {
+      "source": "/case-stoke-and-smoke.html",
+      "destination": "/case/stoke-and-smoke",
+      "permanent": true
     }
   ],
   "rewrites": [
@@ -104,14 +144,6 @@
     {
       "source": "/labs",
       "destination": "/labs.html"
-    },
-    {
-      "source": "/website-analyse",
-      "destination": "/website-analyse.html"
-    },
-    {
-      "source": "/applicatie-ux-audit",
-      "destination": "/applicatie-ux-audit.html"
     },
     {
       "source": "/automatisering",
@@ -164,6 +196,38 @@
     {
       "source": "/whatsapp-bot-bedrijf",
       "destination": "/whatsapp-bot-bedrijf.html"
+    },
+    {
+      "source": "/website-check",
+      "destination": "/website-analyse.html"
+    },
+    {
+      "source": "/applicatie-check",
+      "destination": "/applicatie-ux-audit.html"
+    },
+    {
+      "source": "/pakketten",
+      "destination": "/pakketten.html"
+    },
+    {
+      "source": "/gratis-quickscan",
+      "destination": "/gratis-quickscan.html"
+    },
+    {
+      "source": "/installateurs-en-klusbedrijven",
+      "destination": "/installateurs-en-klusbedrijven.html"
+    },
+    {
+      "source": "/horeca-en-catering",
+      "destination": "/horeca-en-catering.html"
+    },
+    {
+      "source": "/case/nijtec",
+      "destination": "/case-nijtec.html"
+    },
+    {
+      "source": "/case/stoke-and-smoke",
+      "destination": "/case-stoke-and-smoke.html"
     }
   ],
   "headers": [
@@ -196,7 +260,7 @@
         },
         {
           "key": "Content-Security-Policy",
-          "value": "default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://*.analytics.google.com; form-action 'self' https://formspree.io; upgrade-insecure-requests"
+          "value": "default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://formspree.io https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://*.analytics.google.com; form-action 'self' https://formspree.io; upgrade-insecure-requests"
         }
       ]
     }

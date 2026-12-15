@@ -647,7 +647,7 @@
   <a href="/" class="nav-logo" aria-label="Briqk homepage" style="display:flex;align-items:center;gap:10px;"><svg width="22" height="34" viewBox="0 0 28 44" fill="none" aria-hidden="true" focusable="false" style="filter:drop-shadow(0 0 6px #C9F45B);flex-shrink:0;"><polygon points="16,2 6,20 13,20 10,42 22,18 15,18" fill="#C9F45B"/></svg><span style="white-space:nowrap;color:var(--white);">Bri<span>qk</span></span></a>
   <ul class="nav-links">
     <li><a href="/">Briqk studio</a></li>
-    <li><a href="#review-example">Reviews</a></li>
+    <li><a href="#review-example">Website-check</a></li>
     <li><a href="#demo">Assistenten</a></li>
     <li><a href="#ai-demo">E-mail</a></li>
     <li><a href="#workflow-demo">Workflows</a></li>
@@ -660,7 +660,7 @@
 </nav>
 <nav class="mobile-nav" id="mobileNav" aria-label="Mobiele navigatie" aria-hidden="true">
   <a href="/">Briqk studio</a>
-  <a href="#review-example" onclick="toggleMenu()">Reviews</a>
+  <a href="#review-example" onclick="toggleMenu()">Website-check</a>
   <a href="#demo" onclick="toggleMenu()">Assistenten</a>
   <a href="#ai-demo" onclick="toggleMenu()">E-mail</a>
   <a href="#workflow-demo" onclick="toggleMenu()">Workflows</a>
@@ -860,7 +860,7 @@
 <!-- REVIEW EXAMPLE -->
 <section class="review-lab" id="review-example" aria-labelledby="review-example-title">
   <div class="review-lab-head">
-    <div><div class="section-tag">Voorbeeld · fictieve website</div><h2 class="section-title" id="review-example-title">Zo ziet een Website Review eruit.</h2></div>
+    <div><div class="section-tag">Voorbeeld · fictieve website</div><h2 class="section-title" id="review-example-title">Zo ziet een Website-check eruit.</h2></div>
     <p>Geen generieke score uit een tool, maar concrete observaties in beeld. Klik op de markeringen om te zien wat er schuurt, waarom dat telt en wat de oplossing is.</p>
   </div>
   <div class="review-demo-grid">
@@ -877,7 +877,7 @@
       <div class="section-tag" style="margin-bottom:8px">Actieve observatie</div><h3 id="reviewNoteTitle">De belofte blijft te algemeen</h3>
       <div class="note-card"><div class="note-priority" id="reviewNotePriority">Must · Positionering</div><h4 id="reviewNoteWhy">Waarom dit telt</h4><p id="reviewNoteText">Een bezoeker kan niet snel bepalen voor wie de dienst bedoeld is. Daardoor voelt doorklikken als extra uitzoekwerk.</p></div>
       <ul class="mini-backlog"><li><strong>Oplossing:</strong> <span id="reviewNoteFix">maak doelgroep, probleem en uitkomst concreet in de eerste twee zinnen.</span></li><li>Quick win: hoofdactie specifieker maken</li><li>Should: bewijs direct onder de hero plaatsen</li></ul>
-      <a class="review-lab-cta" href="/website-analyse" data-cta-offer="website_review" data-cta-location="labs-example">Ook zo'n review voor jouw site?</a>
+      <a class="review-lab-cta" href="/website-check" data-cta-offer="website_review" data-cta-location="labs-example">Bekijk de Website-check</a>
     </aside>
   </div>
 </section>
@@ -896,7 +896,7 @@
       <div class="ux-question" role="group" aria-labelledby="q7-label"><p id="q7-label">7. Zegt elke knop wat er gebeurt na het klikken?</p><div class="binary"><label><input type="radio" name="q7" value="1" required><span>Ja</span></label><label><input type="radio" name="q7" value="0"><span>Nee</span></label></div></div>
       <div class="ux-question" role="group" aria-labelledby="q8-label"><p id="q8-label">8. Weet een bezoeker wat de volgende stap is na een aanvraag?</p><div class="binary"><label><input type="radio" name="q8" value="1" required><span>Ja</span></label><label><input type="radio" name="q8" value="0"><span>Nee</span></label></div></div>
       <button class="ux-submit" type="submit">Bekijk mijn uitslag</button>
-      <div class="ux-result" id="uxResult" role="status" aria-live="polite"><div class="ux-score" id="uxScore"></div><p id="uxAdvice"></p><a href="/website-analyse" data-cta-offer="website_review" data-cta-location="labs-ux-check">Bekijk de Website Review</a></div>
+      <div class="ux-result" id="uxResult" role="status" aria-live="polite"><div class="ux-score" id="uxScore"></div><p id="uxAdvice"></p><a href="/website-check" data-cta-offer="website_review" data-cta-location="labs-ux-check">Bekijk de Website-check</a></div>
     </form>
   </div>
 </section>
@@ -1150,165 +1150,8 @@
   </div>
 </section>
 
-<!-- PRICING -->
-<section id="prijzen">
-  <div class="section-tag">Startpunten</div>
-  <h2 class="section-title">Duidelijk waar het kan. Maatwerk waar het telt.</h2>
-  <p class="section-sub">Gebruik deze pakketten als vertrekpunt. Na een korte intake weet je precies wat er nodig is, wat het kost en wat wij beheren.</p>
-  <div class="pricing-grid">
-    <div class="pricing-card reveal">
-      <div class="pricing-name">Website op maat</div>
-      <div class="pricing-price"><sup>€</sup>850</div>
-      <div class="pricing-period">vanaf · eenmalig · geen abonnement nodig</div>
-      <div class="pricing-desc">Voor bedrijven die professioneel online willen staan.</div>
-      <ul class="pricing-features">
-        <li>Omvang afgestemd op inhoud en doel</li>
-        <li>Slim contactformulier</li>
-        <li>Mobielvriendelijk design</li>
-        <li>Hosting via Vercel</li>
-        <li>Google Search Console + Bedrijfsprofiel</li>
-        <li>Maandelijks onderhoud</li>
-      </ul>
-      <details class="monthly-accordion">
-        <summary>Optioneel beheer vanaf €99 per maand <span class="ma-chevron">▼</span></summary>
-        <div class="accordion-body"><ul>
-          <li>Hosting, SSL en technische controles</li>
-          <li>Kleine wijzigingen binnen de afgesproken beheeromvang</li>
-          <li>Onderhoud en controle van formulieren</li>
-          <li>Google Search Console monitoring</li>
-          <li>Zonder maandpakket voeren we wijzigingen uit op uurbasis</li>
-        </ul></div>
-      </details>
-      <button class="btn-pricing btn-pricing-dark" type="button" onclick="startGesprek('Starter')" style="margin-top:14px">Start gesprek</button>
-      <a class="pricing-detail" href="/website-laten-maken-mkb">Bekijk pakketdetails</a>
-    </div>
-    <div class="pricing-card featured reveal">
-      <div class="pricing-badge">Aanbevolen</div>
-      <div class="pricing-name">AI Automation &amp; Maatwerk</div>
-      <div class="pricing-price" style="font-size:32px;letter-spacing:-1px;margin:16px 0">Op maat</div>
-      <div class="pricing-period">prijs op aanvraag</div>
-      <div class="pricing-desc">AI automatisering, Micro-SaaS tools of complexe koppelingen.</div>
-      <ul class="pricing-features">
-        <li>Workflow automatisering</li>
-        <li>CRM en tool koppelingen</li>
-        <li>Micro-SaaS tool bouwen</li>
-        <li>Meerdere AI agents</li>
-        <li>Dedicated support</li>
-      </ul>
-      <details class="monthly-accordion">
-        <summary>Wat zit er in de maandkosten? <span class="ma-chevron">▼</span></summary>
-        <div class="accordion-body"><ul>
-          <li>Aantal uur per maand vooraf afgestemd op jouw project</li>
-          <li>Proactief beheer, wij signaleren problemen voordat jij ze ziet</li>
-          <li>Updates bij API-wijzigingen van gekoppelde tools (Make, n8n, CRM)</li>
-          <li>Directe lijn met de bouwer, geen supporttickets</li>
-          <li>Toegang tot het Briqk klantportaal met automation overzicht</li>
-          <li>Prioriteits-support, reactie dezelfde werkdag</li>
-        </ul></div>
-      </details>
-      <button class="btn-pricing btn-pricing-black" type="button" onclick="startGesprek('AI Automatisering')" style="margin-top:14px">Neem contact op</button>
-    </div>
-    <div class="pricing-card reveal">
-      <div class="pricing-badge">Website + Chatbot</div>
-      <div class="pricing-name">Pro Website + Chatbot</div>
-      <div class="pricing-price"><sup>€</sup>1.750</div>
-      <div class="pricing-period">eenmalig + €249/maand</div>
-      <div class="pricing-desc">De complete AI-powered aanwezigheid voor groeiende bedrijven.</div>
-      <ul class="pricing-features">
-        <li>Alles uit Starter</li>
-        <li>AI chatbot (24/7 actief)</li>
-        <li>Agenda-integratie</li>
-        <li>Lead capture</li>
-        <li>WhatsApp koppeling</li>
-        <li>Maandelijkse rapportage</li>
-      </ul>
-      <details class="monthly-accordion">
-        <summary>Wat zit er in €249/maand? <span class="ma-chevron">▼</span></summary>
-        <div class="accordion-body"><ul>
-          <li>Website en domein altijd online, wij beheren alles</li>
-          <li>Maandelijkse aanpassingen en optimalisaties (website en chatbot)</li>
-          <li>Chatbot bijhouden zodat antwoorden altijd kloppen</li>
-          <li>Maandelijkse rapportage: bezoekers, leads en chatgesprekken</li>
-          <li>Toegang tot het Briqk klantportaal met live dashboard</li>
-          <li>Prioriteits-support, reactie dezelfde werkdag</li>
-        </ul></div>
-      </details>
-      <button class="btn-pricing btn-pricing-dark" type="button" onclick="startGesprek('Pro Website')" style="margin-top:14px">Start gesprek</button>
-      <a class="pricing-detail" href="/ai-website-laten-maken">Bekijk pakketdetails</a>
-    </div>
-    <div class="pricing-card reveal">
-      <div class="pricing-name">Chatbot Add-on</div>
-      <div class="pricing-price"><sup>€</sup>600</div>
-      <div class="pricing-period">eenmalig + €149/maand</div>
-      <div class="pricing-desc">Heb je al een website? Voeg een AI chatbot toe.</div>
-      <ul class="pricing-features">
-        <li>AI chatbot op jouw website</li>
-        <li>Getraind op jouw bedrijfsinfo</li>
-        <li>Agenda-integratie</li>
-        <li>Maandelijks onderhoud</li>
-      </ul>
-      <details class="monthly-accordion">
-        <summary>Wat zit er in €149/maand? <span class="ma-chevron">▼</span></summary>
-        <div class="accordion-body"><ul>
-          <li>Chatbot altijd online, wij houden hem draaiende</li>
-          <li>Maandelijkse updates zodat antwoorden actueel blijven</li>
-          <li>Technisch onderhoud en monitoring</li>
-          <li>Support via WhatsApp, reactie binnen 24 uur</li>
-        </ul></div>
-      </details>
-      <button class="btn-pricing btn-pricing-dark" type="button" onclick="startGesprek('Chatbot Add-on')" style="margin-top:14px">Start gesprek</button>
-    </div>
-    <div class="pricing-card reveal">
-      <div class="pricing-name">WhatsApp Bot</div>
-      <div class="pricing-price"><sup>€</sup>750</div>
-      <div class="pricing-period">eenmalig + €149/maand</div>
-      <div class="pricing-desc">Automatisch reageren op WhatsApp-berichten.</div>
-      <ul class="pricing-features">
-        <li>WhatsApp Business koppeling</li>
-        <li>Automatische begroeting</li>
-        <li>FAQ afhandeling</li>
-        <li>Afspraken inplannen</li>
-        <li>Escalatie naar eigenaar</li>
-      </ul>
-      <details class="monthly-accordion">
-        <summary>Wat zit er in €149/maand? <span class="ma-chevron">▼</span></summary>
-        <div class="accordion-body"><ul>
-          <li>Bot altijd online, ook buiten kantooruren</li>
-          <li>Maandelijkse updates (antwoorden en flows bijhouden)</li>
-          <li>Maandelijkse rapportage: gesprekken, leads en conversies</li>
-          <li>Toegang tot het Briqk klantportaal met live overzicht</li>
-          <li>Support via WhatsApp, reactie binnen 24 uur</li>
-        </ul></div>
-      </details>
-      <button class="btn-pricing btn-pricing-dark" type="button" onclick="startGesprek('WhatsApp Bot')" style="margin-top:14px">Start gesprek</button>
-      <a class="pricing-detail" href="/whatsapp-bot-bedrijf">Bekijk pakketdetails</a>
-    </div>
-    <div class="pricing-card reveal">
-      <div class="pricing-name">Lead Qualifier Agent</div>
-      <div class="pricing-price"><sup>€</sup>950</div>
-      <div class="pricing-period">eenmalig + €199/maand</div>
-      <div class="pricing-desc">Nooit meer tijd verliezen aan slechte leads.</div>
-      <ul class="pricing-features">
-        <li>Kwalificatievragen automatisch</li>
-        <li>Warm / koud / niet relevant scoring</li>
-        <li>Warme leads direct doorsturen</li>
-        <li>WhatsApp of e-mail notificatie</li>
-        <li>Maandelijkse leadrapportage</li>
-      </ul>
-      <details class="monthly-accordion">
-        <summary>Wat zit er in €199/maand? <span class="ma-chevron">▼</span></summary>
-        <div class="accordion-body"><ul>
-          <li>Agent 24/7 actief, elke lead wordt automatisch gekwalificeerd</li>
-          <li>Maandelijkse updates (scorecriteria en vragen bijstellen)</li>
-          <li>Maandelijkse rapportage: warm, koud en niet relevant</li>
-          <li>Toegang tot het Briqk klantportaal met lead dashboard</li>
-          <li>Support via WhatsApp, reactie binnen 24 uur</li>
-        </ul></div>
-      </details>
-      <button class="btn-pricing btn-pricing-dark" type="button" onclick="startGesprek('Lead Qualifier')" style="margin-top:14px">Start gesprek</button>
-    </div>
-  </div>
-</section>
+<!-- CENTRALE PAKKETTENPAGINA -->
+<section id="prijzen"><div class="section-tag">Briqk-pakketten</div><h2 class="section-title">Van demo naar een plan voor je bedrijf.</h2><p class="section-sub">Bekijk websitebeheer en losse modules, met de bouw- en beheerkosten duidelijk apart.</p><a class="btn-primary" href="/pakketten">Bekijk de pakketten</a></section>
 
 <!-- CONTACT -->
 <section id="contact" style="background:var(--grey)">
@@ -1513,7 +1356,7 @@ function getLocalAssistantReply(message) {
   const question = message.toLocaleLowerCase('nl-NL');
 
   if (question.includes('kost') || question.includes('prijs') || question.includes('budget')) {
-    return 'Een website op maat begint bij €850 en vereist geen abonnement. Optioneel beheer met onderhoud en afgesproken wijzigingen begint bij €99 per maand; zonder pakket voeren we latere aanpassingen op uurbasis uit.';
+    return 'Een website op maat begint bij €850 en vereist geen abonnement. Optioneel technisch beheer begint bij €59 per maand excl. btw; Zorg met afgesproken wijzigingen kost €99 per maand; zonder pakket voeren we latere aanpassingen op uurbasis uit.';
   }
   if (question.includes('snel') || question.includes('live') || question.includes('lang') || question.includes('oplever')) {
     return 'Na de intake en zodra alle input compleet is, kan je website meestal binnen 2 weken live. Je krijgt vooraf een duidelijke planning.';
