@@ -30,6 +30,7 @@
 <link rel="stylesheet" href="/assets/fonts/fonts.css">
 <link rel="stylesheet" href="/assets/managed-pages.css">
 <script src="/assets/site-tracking.js" defer></script>
+<script src="/assets/home-contact.js" defer></script>
 <style>
   :root {
     --black: #0b0e0d;
@@ -784,6 +785,46 @@
     .ai-entry-grid { grid-template-columns: 1fr; gap: 36px; }
     .ai-entry-item { grid-template-columns: 1fr; gap: 8px; }
   }
+  :root { --header-height: 70px; }
+  #main-content, #main-content :is([id], a, button, summary, input, select, textarea, [tabindex]) { scroll-margin-top: calc(var(--header-height) + 18px); }
+  .mobile-nav { top: var(--header-height); max-height: calc(100dvh - var(--header-height)); overflow-y: auto; }
+  .home-trust, .home-sectors, #contact { padding-block: clamp(52px, 6vw, 88px); }
+  .home-trust { background: #101512; }
+  .home-trust-grid { display: grid; grid-template-columns: minmax(0, 300px) minmax(0, 600px); gap: clamp(26px, 6vw, 98px); align-items: center; }
+  .home-portrait { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 18px; }
+  .home-trust-copy .section-title { max-width: 13em; }
+  .trust-intro { margin-top: 20px; color: #c3ccc4; font-size: 1.0625rem; }
+  .trust-review { border-left: 2px solid var(--lime); margin-top: 24px; padding: 8px 0 8px 16px; }
+  .trust-review-label { color: var(--white); font-weight: 700; }
+  .trust-review-placeholder { color: #b6c0b7; }
+  .focus-actions { display: flex; flex-wrap: wrap; gap: 12px 24px; }
+  .focus-track > p, .focus-list li, .case-copy p, .work-intro { font-size: 1rem; }
+  .case-copy p { color: #46534a; }
+  .case-copy .case-meta, .case-copy .case-scope span { color: #4a584f; }
+  .case-copy .case-actions { display: flex; flex-wrap: wrap; gap: 8px 18px; }
+  .case-copy .case-actions .case-link { margin: 0; }
+  .offer-section .plan-card .plan-price { color: var(--ink); font: 700 clamp(1.9rem, 3vw, 2.65rem)/1.1 var(--font-display); }
+  .home-paid-checks { border-top: 1px solid #c9c4b8; color: #3c463d; margin-top: 28px; padding-top: 16px; font-size: 1rem; }
+  .home-paid-checks a { color: var(--ink); text-underline-offset: 3px; }
+  .home-paid-checks span { margin-inline: 5px; }
+  .home-sectors { background: #111512; }
+  .home-sectors .section-title { font-size: clamp(2rem,4vw,3.3rem); }
+  #contact .contact-layout { margin-top: 0; gap: clamp(24px, 6vw, 80px); }
+  #contact .contact-form { padding: clamp(18px, 3vw, 36px); }
+  #contact .form-group label { font-size: 1rem; color: var(--white); }
+  #contact .form-group label span, #contact .form-note { color: #c0c9c1; }
+  #contact .form-note { font-size: 1rem; }
+  #contact :is(input,select,textarea):not([type=hidden]) { font-size: 1rem; }
+  #contact :is(input,textarea)::placeholder { color: #a7b3a9; opacity: 1; }
+  #contact #formHulp { appearance: auto; }
+  #contact #formHulp:invalid { color: #b6c0b7; }
+  #contact :is(input,select,textarea):focus-visible { outline: 2px solid var(--lime); outline-offset: 3px; }
+  @media(max-width: 760px) {
+    .home-trust-grid { grid-template-columns: 1fr; }
+    .home-portrait { max-width: 210px; }
+    .home-sector-links { flex-direction: column; align-items: start; }
+    .home-paid-checks a { display: inline-block; }
+  }
 </style>
 </head>
 <body>
@@ -854,7 +895,7 @@
     <p class="work-intro">Twee totaal verschillende bedrijven, dus ook twee totaal verschillende digitale werelden. Dat is precies het punt: we bouwen geen template met een ander logo, maar een site die klopt bij het merk, de klant en het doel.</p>
   </div>
   <div class="case-list">
-    <article class="case-card reveal">
+    <article class="case-card">
       <div class="case-gallery" aria-label="Desktop- en mobiele preview van Nijtec">
         <a class="case-shot desktop" href="https://nijtec.nl/" target="_blank" rel="noopener noreferrer" aria-label="Bekijk Nijtec op desktopformaat in een nieuw tabblad">
           <img src="/assets/cases/nijtec-desktop.webp" width="1280" height="760" loading="lazy" decoding="async" alt="Desktopweergave van de vernieuwde website van Nijtec">
@@ -869,29 +910,51 @@
         <h3>Technische expertise, helder in beeld.</h3>
         <p>Een compleet herontwerp voor een specialist in lijmen, kitten, coatings en montage. De nieuwe site vertaalt een breed technisch assortiment naar een rustige, zakelijke ervaring met duidelijke productroutes.</p>
         <div class="case-scope"><span>Strategie</span><span>Art direction</span><span>Webdesign</span><span>Development</span></div>
-        <a class="case-link" href="https://nijtec.nl/" target="_blank" rel="noopener noreferrer">Bekijk de website<span class="sr-only"> van Nijtec (opent in een nieuw tabblad)</span></a>
-        <a class="case-link case-detail-link" href="/case/nijtec">Lees de case</a>
+        <div class="case-actions">
+          <a class="case-link" href="https://nijtec.nl/" target="_blank" rel="noopener noreferrer">Bekijk de website<span class="sr-only"> van Nijtec (opent in een nieuw tabblad)</span></a>
+          <a class="case-link" href="/case/nijtec">Lees de case<span class="sr-only"> van Nijtec</span></a>
+        </div>
       </div>
     </article>
-    <article class="case-card stoke-case reveal">
-      <a class="case-gallery" href="https://stokeandsmoke.nl/" target="_blank" rel="noopener noreferrer" aria-label="Bekijk de website van Stoke &amp; Smoke (opent in een nieuw tabblad)">
+    <article class="case-card stoke-case">
+      <a class="case-gallery" href="https://stokeandsmoke.nl/" target="_blank" rel="noopener noreferrer">
         <div class="case-shot desktop">
           <img src="/assets/cases/stoke-smoke-desktop.webp" width="1280" height="760" loading="lazy" decoding="async" alt="Desktopweergave van de website van Stoke &amp; Smoke">
         </div>
         <div class="case-shot mobile">
           <img src="/assets/cases/stoke-smoke-mobile.webp" width="390" height="844" loading="lazy" decoding="async" alt="Mobiele weergave van de website van Stoke &amp; Smoke">
         </div>
-        <span class="case-number">02</span>
+        <span class="case-number" aria-hidden="true">02</span>
       </a>
       <div class="case-copy">
         <div class="case-meta">Stoke &amp; Smoke · BBQ catering</div>
         <h3>Je ruikt het vuur bijna door je scherm.</h3>
         <p>Een food-first website voor BBQ-catering uit Arnhem. Donker, warm en uitgesproken, met fotografie in de hoofdrol en een korte route van sfeer naar aanvraag via e-mail of WhatsApp.</p>
         <div class="case-scope"><span>Concept</span><span>Art direction</span><span>Webdesign</span><span>Leadflow</span></div>
-        <a class="case-link" href="https://stokeandsmoke.nl/" target="_blank" rel="noopener noreferrer">Bekijk de website<span class="sr-only"> van Stoke &amp; Smoke (opent in een nieuw tabblad)</span></a>
-        <a class="case-link case-detail-link" href="/case/stoke-and-smoke">Lees de case</a>
+        <div class="case-actions">
+          <a class="case-link" href="https://stokeandsmoke.nl/" target="_blank" rel="noopener noreferrer">Bekijk de website<span class="sr-only"> van Stoke &amp; Smoke (opent in een nieuw tabblad)</span></a>
+          <a class="case-link" href="/case/stoke-and-smoke">Lees de case<span class="sr-only"> van Stoke &amp; Smoke</span></a>
+        </div>
       </div>
     </article>
+  </div>
+</section>
+
+<!-- OVER BRIQK -->
+<section class="home-trust" id="over-briqk" aria-labelledby="trust-title">
+  <div class="home-trust-grid">
+    <img class="home-portrait" src="/assets/damian-portrait-placeholder.svg" width="400" height="500" alt="Placeholder voor een portret van Damian Kootstra" loading="lazy" decoding="async">
+    <div class="home-trust-copy">
+      <div class="section-tag">Over Briqk · Arnhem</div>
+      <h2 class="section-title" id="trust-title">Eén aanspreekpunt, ook na livegang.</h2>
+      <!-- [OVER-TEKST]: bevestig of vervang de tijdelijke tekst hieronder. -->
+      <p class="trust-intro">Ik ben Damian, oprichter van Briqk. Ik bouw je website en denk mee over wat er na een aanvraag moet gebeuren. Ook na oplevering spreek je rechtstreeks met mij af wat je zelf bijhoudt en wat ik van je overneem.</p>
+      <div class="trust-review">
+        <p class="trust-review-label">Ruimte voor een klantreview</p>
+        <p class="trust-review-placeholder">[REVIEW + NAAM KLANT]</p>
+        <!-- [GOOGLE-REVIEWSLINK]: voeg toe zodra het profiel is bevestigd. -->
+      </div>
+    </div>
   </div>
 </section>
 
@@ -905,19 +968,19 @@
     <p class="focus-intro">Een nieuwe website, een redesign of hulp met terugkerend werk? We kunnen direct beginnen als de opdracht duidelijk is.</p>
   </div>
   <div class="focus-grid">
-    <article class="focus-track reveal" id="websites">
+    <article class="focus-track" id="websites">
       <div class="focus-number">Websites</div>
       <h3>Nieuw bouwen of sterk redesignen</h3>
       <p>Van positionering en ontwerp tot een snelle, responsive website die past bij je bedrijf en klanten richting actie helpt.</p>
       <ul class="focus-list"><li>Nieuwe websites</li><li>Website redesign</li><li>Development en doorontwikkeling</li></ul>
       <a class="focus-link" href="/website-laten-maken-mkb">Bekijk websites</a>
     </article>
-    <article class="focus-track reveal" id="automatisering">
+    <article class="focus-track" id="automatisering">
       <div class="focus-number">Workflows, AI &amp; automatisering</div>
       <h3>Minder overdracht, minder routinewerk</h3>
       <p>We brengen eerst het proces scherp in beeld en bouwen daarna de workflow, koppeling, AI-toepassing of maatwerktool die daarbij past.</p>
       <ul class="focus-list"><li>Leadverwerking en CRM-koppelingen</li><li>E-mail, planning en notificaties</li><li>Documenten en gegevens uitlezen en verwerken</li></ul>
-      <a class="focus-link" href="/automatisering">Bekijk automatisering</a>
+      <div class="focus-actions"><a class="focus-link" href="/automatisering">Bekijk automatisering</a><a class="focus-link" id="ai-advies" href="/ai-advies-mkb">Bekijk AI-advies</a></div>
     </article>
   </div>
   <div class="focus-bridge">
@@ -927,113 +990,60 @@
   </div>
 </section>
 
-<!-- AI-ADVIES ALS EXTRA DIENST -->
-<section class="ai-entry-section" id="ai-advies" aria-labelledby="ai-entry-title">
-  <div class="ai-entry-grid">
-    <div class="ai-entry-copy">
-      <div class="section-tag">Extra dienst · AI-advies</div>
-      <h2 id="ai-entry-title">AI als kern van de vraag. Of als slimme laag in wat we al bouwen.</h2>
-      <p>We helpen bepalen waar AI waarde toevoegt, wat verantwoord met je data kan en welke eerste toepassing haalbaar is. Daarna kunnen we adviseren, een pilot bouwen of AI onderdeel maken van een website of workflow.</p>
-      <a class="focus-link" href="/ai-advies-mkb">Ontdek AI-advies voor MKB</a>
-    </div>
-    <div class="ai-entry-list">
-      <article class="ai-entry-item"><strong>Advies &amp; roadmap</strong><p>Van losse ideeën naar concrete use-cases, prioriteiten, randvoorwaarden en een realistische volgende stap.</p></article>
-      <article class="ai-entry-item"><strong>Data &amp; documenten</strong><p>Informatie uit pdf’s, scans, e-mail of spreadsheets uitlezen, controleren en gestructureerd doorzetten.</p></article>
-      <article class="ai-entry-item"><strong>Bouwen &amp; inbedden</strong><p>Kennisassistenten, agents en AI binnen websites, workflows, CRM, planning of een maatwerktool.</p></article>
-    </div>
-  </div>
-</section>
-
-<!-- AANBOD EN PRIJZEN -->
+<!-- PAKKETTEN -->
 <section class="offer-section" id="prijzen" aria-labelledby="offers-title">
-  <div class="section-tag">Na livegang</div>
-  <h2 class="section-title" id="offers-title">Niet alleen je site. Ook wat er na een aanvraag gebeurt.</h2>
-  <p class="offer-intro">We houden je website technisch bij. Als je ook klantopvolging afspreekt, controleren we of formulieren en meldingen bij de juiste persoon terechtkomen. Zo weet je wie er aan zet is.</p>
-  <div class="home-plan-strip">
-    <article><h3>Basis</h3><p><strong>€59/mnd</strong> · Technisch beheer</p></article>
-    <article><h3>Zorg</h3><p><strong>€99/mnd</strong> · Beheer, wijzigingen en maandrapport</p></article>
-    <article><h3>Groei</h3><p><strong>€249/mnd</strong> · Doorontwikkeling en beheer van één module</p></article>
+  <div class="section-tag">Pakketten</div>
+  <h2 class="section-title" id="offers-title">Kies hoeveel je wilt uitbesteden.</h2>
+  <p class="offer-intro">Van technisch beheer tot het bijhouden van je formulieren en afgesproken klantopvolging. Bouw vanaf €850 eenmalig; beheer kies je apart. Alle bedragen zijn excl. btw.</p>
+  <div class="plan-grid">
+    <article class="plan-card recommended">
+      <div class="plan-heading"><h3>Zorg</h3><span class="plan-badge">Aanbevolen</span><!-- [MEEST GEKOZEN]: alleen tonen nadat dit uit pakketkeuzes blijkt. --></div>
+      <p class="plan-price">€99 <span>per maand</span></p>
+      <ul class="plan-includes"><li>Alles uit Basis</li><li>Tot 1 uur wijzigingen per maand</li><li>Een maandrapport</li></ul>
+      <a class="plan-action" href="/?pakket=zorg#contact" data-cta-offer="pakket_zorg" data-cta-location="homepage-pakketten">Kies Zorg</a>
+    </article>
+    <article class="plan-card">
+      <div class="plan-heading"><h3>Basis</h3></div>
+      <p class="plan-price">€59 <span>per maand</span></p>
+      <ul class="plan-includes"><li>Technisch beheer en updates</li><li>Hosting en SSL</li><li>Back-ups en monitoring</li><li>Geen wijzigingen inbegrepen</li></ul>
+      <a class="plan-action" href="/?pakket=basis#contact" data-cta-offer="pakket_basis" data-cta-location="homepage-pakketten">Kies Basis</a>
+    </article>
+    <article class="plan-card">
+      <div class="plan-heading"><h3>Groei</h3></div>
+      <p class="plan-price">€249 <span>per maand</span></p>
+      <ul class="plan-includes"><li>Alles uit Zorg</li><li>Tot 2 uur extra doorontwikkeling per maand</li><li>Beheer van één module</li><li>Een kwartaalgesprek</li></ul>
+      <a class="plan-action" href="/?pakket=groei#contact" data-cta-offer="pakket_groei" data-cta-location="homepage-pakketten">Kies Groei</a>
+    </article>
   </div>
-  <p class="offer-intro">Excl. btw. Bouw staat los van beheer; aanvragen bespreken is geen bestelling.</p>
-  <a class="home-text-link" href="/pakketten">Vergelijk Basis, Zorg en Groei</a>
-  <div class="review-route" id="reviews">
-    <div class="review-route-copy">
-      <div class="section-tag">Betaalde analyses</div>
-      <h3>Wil je weten wat beter kan?</h3>
-      <p>Voor een bestaande website of applicatie. Je krijgt concrete verbeterpunten in volgorde van prioriteit.</p>
-    </div>
-    <div>
-      <div class="review-cards">
-        <a class="review-card" href="/website-check" data-cta-offer="website_review"><div><h3>Website-check</h3><p>Mobiel, snelheid, duidelijkheid en de route naar contact.</p></div><strong>€495</strong></a>
-        <a class="review-card" href="/applicatie-check" data-cta-offer="product_review"><div><h3>Applicatie-check</h3><p>Waar lopen gebruikers vast in je applicatie of portaal?</p></div><strong>vanaf €1.250</strong></a>
-      </div>
-      <p class="review-credit">Ga je binnen 30 dagen door met een redesign door Briqk? Dan verrekenen we de kosten van de check.</p>
-    </div>
-  </div>
+  <a class="home-text-link" href="/pakketten">Vergelijk de pakketten en modules</a>
+  <p class="home-paid-checks" id="reviews">Betaalde analyses: <a href="/website-check" data-cta-offer="website_review">Website-check (€495)</a> <span aria-hidden="true">·</span> <a href="/applicatie-check" data-cta-offer="product_review">Applicatie-check (vanaf €1.250)</a>.</p>
 </section>
-<section class="focus-section home-trust" id="over-briqk" aria-labelledby="trust-title">
-  <div class="focus-head">
-    <div><div class="section-tag">Over Briqk · Arnhem</div><h2 class="section-title" id="trust-title">Eén aanspreekpunt, ook na livegang.</h2></div>
-    <div class="focus-intro">
-      <!-- [PORTRETFOTO]: voeg een goedgekeurde foto toe. [OVER BRIQK-TEKST]: vervang of bevestig de tekst hieronder. -->
-      <p>Briqk is de digitale studio van Damian Kootstra in Arnhem. Je stemt rechtstreeks met mij af wat je site moet doen en wat er na een aanvraag moet gebeuren.</p>
-      <!-- [GOOGLE-REVIEWSLINK]: vul de bevestigde profiel-URL in voordat je dit blok zichtbaar maakt. -->
-      <div class="home-testimonials" hidden><h3>Google-reviews</h3></div>
-    </div>
-  </div>
+
+<!-- VOOR WIE -->
+<section class="home-sectors" id="voor-wie" aria-labelledby="sectors-title">
+  <div class="section-tag">Voor wie · regio Arnhem</div>
+  <h2 class="section-title" id="sectors-title">Websites voor jouw manier van werken.</h2>
   <nav class="home-sector-links" aria-label="Voor jouw branche"><a href="/installateurs-en-klusbedrijven">Installateurs en klusbedrijven</a><a href="/horeca-en-catering">Horeca en catering</a></nav>
-</section>
-
-<!-- BRIQK LABS TEASER -->
-<section class="labs-teaser" aria-labelledby="labs-title">
-  <div class="labs-head">
-    <div>
-      <div class="section-tag">Briqk Labs · zelf proberen</div>
-      <h2 class="section-title" id="labs-title">Geen beloftes.<br>Werkende experimenten.</h2>
-    </div>
-    <p class="labs-intro">In Labs laten we zien hoe een digitaal proces in de praktijk kan werken. Iedere demo is duidelijk gelabeld als werkende toepassing of simulatie.</p>
-  </div>
-  <div class="labs-list">
-    <a class="lab-row reveal" href="/labs#demo"><span class="lab-index">01</span><span class="lab-title">Digitale assistenten</span><span class="lab-copy">Ervaar het verschil tussen vragen beantwoorden en een aanvraag gericht kwalificeren.</span><span class="lab-action">Open demo</span></a>
-    <a class="lab-row reveal" href="/labs#ai-demo"><span class="lab-index">02</span><span class="lab-title">E-mail naar actie</span><span class="lab-copy">Bekijk hoe een binnenkomend bericht wordt herkend, gesorteerd en voorbereid voor opvolging.</span><span class="lab-action">Open simulatie</span></a>
-    <a class="lab-row reveal" href="/labs#workflow-demo"><span class="lab-index">03</span><span class="lab-title">Workflow in beweging</span><span class="lab-copy">Volg wat er gebeurt wanneer een aanvraag CRM, notificaties en planning activeert.</span><span class="lab-action">Open simulatie</span></a>
-  </div>
-  <a class="labs-cta" href="/labs">Bekijk alle Briqk Labs-experimenten</a>
-</section>
-
-<div id="demo" class="home-demo-links"><a href="/labs#demo">Bekijk de demo’s in Labs</a><a id="ai-demo" href="/labs#ai-demo">Open e-maildemo</a><a id="workflow-demo" href="/labs#workflow-demo">Open workflowdemo</a></div>
-
-<!-- AANPAK -->
-<section class="how approach-refined" id="aanpak" aria-labelledby="approach-title">
-  <div class="section-tag">Onze aanpak</div>
-  <h2 class="section-title" id="approach-title">Eerst begrijpen.<br>Dan ontwerpen en bouwen.</h2>
-  <p class="section-sub">We kiezen geen tool voordat het probleem helder is. Zo ontstaat één oplossing die past bij je klant, je team en de manier waarop het bedrijf echt werkt.</p>
-  <div class="steps">
-    <article class="step reveal"><div class="step-num">01</div><h3>Scherpstellen</h3><p>We brengen merk, klant, doelen en knelpunten terug tot een duidelijke opdracht.</p></article>
-    <article class="step reveal"><div class="step-num">02</div><h3>Richting bepalen</h3><p>Inhoud, vorm en functionele keuzes worden één doordacht concept.</p></article>
-    <article class="step reveal"><div class="step-num">03</div><h3>Zichtbaar bouwen</h3><p>Je kijkt mee in een werkende versie en geeft feedback op wat je echt ziet en gebruikt.</p></article>
-    <article class="step reveal"><div class="step-num">04</div><h3>Lanceren &amp; verbeteren</h3><p>Na livegang blijven website en processen beheersbaar en uitbreidbaar.</p></article>
-  </div>
 </section>
 
 <!-- CONTACT -->
 <section id="contact" style="background:var(--grey)">
   <div class="contact-layout">
-    <div class="contact-info reveal">
+    <div class="contact-info">
       <div class="section-tag">Contact</div>
-      <h2>Zullen we iets bouwen dat wél blijft hangen?</h2>
-      <p>Vertel waar je bedrijf nu staat en wat er beter moet aan de klantreis, website of het proces erachter. Je krijgt binnen 24 uur per e-mail een persoonlijk antwoord.</p>
+      <h2>Waar kunnen we je bij helpen?</h2>
+      <p>Vertel kort wat je nodig hebt. We denken mee en reageren per e-mail.</p>
       <div class="contact-items">
         <div class="contact-item"><div class="contact-item-icon" aria-hidden="true"></div>Arnhem · actief in heel Nederland</div>
         <div class="contact-item"><div class="contact-item-icon" aria-hidden="true"></div><a href="mailto:info@briqk.nl" style="color:var(--lime);text-decoration:underline;text-underline-offset:3px;">info@briqk.nl</a></div>
         <!-- [ZAKELIJK WHATSAPP-NUMMER]: voeg alleen een goedgekeurde wa.me-link toe. -->
         <button type="button" class="home-whatsapp" disabled hidden>Stuur een WhatsApp-bericht</button>
-        <div class="contact-item"><div class="contact-item-icon" aria-hidden="true"></div>Reactie per e-mail binnen 24 uur</div>
         <div class="contact-item"><div class="contact-item-icon" aria-hidden="true"></div>Eerste kennismaking is vrijblijvend</div>
       </div>
     </div>
-    <form class="contact-form reveal" action="https://formspree.io/f/xlgpodnl" method="POST" aria-describedby="formPrivacy" data-track-form>
+    <form id="contact-form" class="contact-form" action="https://formspree.io/f/xlgpodnl" method="POST" aria-describedby="formPrivacy" data-track-form>
       <input type="hidden" name="_next" value="https://www.briqk.nl/bedankt?offer=anders" />
+      <input type="hidden" name="pakket" id="formPakket" value="">
       <input type="hidden" name="_subject" value="Nieuwe aanvraag via briqk.nl" />
       <label class="form-hp" aria-hidden="true">Laat dit veld leeg<input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label>
       <div class="success-msg" id="formSuccess" role="status" aria-live="polite">Bedankt! Je aanvraag is verstuurd. We antwoorden binnen 24 uur per e-mail.</div>
@@ -1044,37 +1054,32 @@
       <div class="form-group">
         <label for="formEmail">E-mailadres</label>
         <input type="email" id="formEmail" name="email" placeholder="jan@bedrijf.nl" autocomplete="email" aria-describedby="emailError" required />
-        <span id="emailError" role="alert" style="display:none;font-size:12px;color:#ff6b6b;margin-top:4px;">Vul een geldig e-mailadres in.</span>
+        <span id="emailError" role="alert" style="display:none;font-size:1rem;color:#ff9595;margin-top:4px;">Vul een geldig e-mailadres in.</span>
       </div>
       <div class="form-group">
-        <label for="formType">Type bedrijf</label>
-        <select id="formType" name="bedrijfstype" required>
-          <option value="" disabled selected>Selecteer je type bedrijf</option>
-          <option>ZZP / Freelancer</option>
-          <option>MKB (2-10 medewerkers)</option>
-          <option>MKB (10-50 medewerkers)</option>
-          <option>Anders</option>
+        <label for="formTelefoon">Telefoon <span>(optioneel)</span></label>
+        <input type="tel" id="formTelefoon" name="telefoon" autocomplete="tel" maxlength="40">
+      </div>
+      <div class="form-group">
+        <label for="formHulp">Waar kunnen we je mee helpen?</label>
+        <select id="formHulp" name="interesse" aria-describedby="formPakketNotitie" required>
+          <option value="" selected disabled>Maak een keuze</option>
+          <option>Nieuwe website</option>
+          <option>Redesign</option>
+          <option>Beheerpakket</option>
+          <option>Automatisering of AI</option>
+          <option>Website-check</option>
+          <option>Iets anders</option>
         </select>
+        <p class="form-note" id="formPakketNotitie" aria-live="polite" hidden></p>
       </div>
-      <fieldset class="form-group form-fieldset">
-        <legend>Interesse in (meerdere mogelijk)</legend>
-        <div style="display:flex;flex-direction:column;gap:8px;margin-top:4px;" id="interesseCheckboxes">
-          <label class="interest-option"><input type="checkbox" name="interesse" value="Nieuwe website"> Nieuwe website</label>
-          <label class="interest-option"><input type="checkbox" name="interesse" value="Website Redesign"> Website Redesign</label>
-          <label class="interest-option"><input type="checkbox" name="interesse" value="Website-check"> Website-check</label>
-          <label class="interest-option"><input type="checkbox" name="interesse" value="Applicatie-check"> Applicatie-check</label>
-          <label class="interest-option"><input type="checkbox" name="interesse" value="Workflow en automatisering"> Workflow &amp; automatisering</label>
-          <label class="interest-option"><input type="checkbox" name="interesse" value="AI-advies en roadmap"> AI-advies &amp; roadmap</label>
-          <label class="interest-option"><input type="checkbox" name="interesse" value="Klantportaal of maatwerk"> Klantportaal of maatwerk</label>
-        </div>
-      </fieldset>
       <div class="form-group">
-        <label for="formBericht">Vraag of opmerking (optioneel)</label>
-        <textarea id="formBericht" name="bericht" placeholder="Vertel iets over jouw bedrijf..."></textarea>
+        <label for="formBericht">Bericht <span>(optioneel)</span></label>
+        <textarea id="formBericht" name="bericht" maxlength="2000" placeholder="Vertel kort wat je nodig hebt"></textarea>
       </div>
-      <div class="form-group"><label for="formPakket">Beheer (optioneel)</label><select id="formPakket" name="pakket"><option value="">Nog geen voorkeur</option><option value="basis">Basis</option><option value="zorg">Zorg</option><option value="groei">Groei</option><option value="geen">Geen abonnement</option></select></div>
       <p class="form-note" id="formPrivacy">Je gegevens worden via Formspree verwerkt om je aanvraag te beantwoorden. Lees ons <a href="/privacy">privacybeleid</a>.</p>
-      <button type="submit" class="form-submit">Plan een kennismaking</button>
+      <p class="form-note" id="contact-status" role="status" hidden></p>
+      <button type="submit" class="form-submit">Verstuur je aanvraag</button>
     </form>
   </div>
 </section>
@@ -1095,7 +1100,7 @@
     <a href="/applicatie-check" style="color:#bbb;">Applicatie-check</a>
     <a href="/gratis-quickscan" style="color:#bbb;">Gratis quickscan</a>
     <a href="/website-laten-maken-arnhem" style="color:#bbb;">Website laten maken in Arnhem</a>
-    <a href="#aanpak" style="color:#bbb;">Aanpak</a>
+    <a href="/website-laten-maken-mkb#aanpak" style="color:#bbb;">Aanpak</a>
     <a href="/blog/ai-voor-mkb" style="color:#bbb;">Inzichten</a>
   </nav>
   <p style="font-size:14px;color:#aaa">Briqk is een handelsnaam van Kootstra Digital · info@briqk.nl · briqk.nl</p>
@@ -1113,7 +1118,12 @@
 </aside>
 
 <script>
-const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const header = document.querySelector('.main-nav');
+function syncHeaderHeight() {
+  document.documentElement.style.setProperty('--header-height', Math.ceil(header.getBoundingClientRect().height) + 'px');
+}
+syncHeaderHeight();
+if ('ResizeObserver' in window) new ResizeObserver(syncHeaderHeight).observe(header);
 
 function toggleMenu() {
   const ham = document.getElementById('hamburger');
@@ -1134,26 +1144,19 @@ function closeMenu() {
 }
 
 document.addEventListener('keydown', event => {
-  if (event.key === 'Escape') closeMenu();
+  if (event.key === 'Escape' && document.getElementById('mobileNav').classList.contains('open')) {
+    closeMenu();
+    document.getElementById('hamburger').focus();
+  }
 });
 
-const reveals = document.querySelectorAll('.reveal');
-if ('IntersectionObserver' in window && !prefersReducedMotion) {
-  const observer = new IntersectionObserver(entries => {
-    entries.forEach((entry, i) => {
-      if (entry.isIntersecting) {
-        setTimeout(() => entry.target.classList.add('visible'), i * 80);
-        observer.unobserve(entry.target);
-      }
-    });
-  }, { threshold: 0.1 });
-  reveals.forEach(el => observer.observe(el));
-} else {
-  reveals.forEach(el => el.classList.add('visible'));
-}
+document.addEventListener('focusin', event => {
+  if (!event.target.closest('main')) return;
+  const top = event.target.getBoundingClientRect().top;
+  if (top < header.getBoundingClientRect().bottom + 8) event.target.scrollIntoView({block:'start',behavior:'instant'});
+});
 
 (function() {
-  var contactForm = document.querySelector('.contact-form');
   var emailInput = document.getElementById('formEmail');
   var emailErr = document.getElementById('emailError');
   var emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
@@ -1182,11 +1185,8 @@ if ('IntersectionObserver' in window && !prefersReducedMotion) {
 
   emailInput.addEventListener('blur', validateEmail);
   emailInput.addEventListener('input', validateEmail);
-  contactForm.addEventListener('submit', validateEmail);
 
   var params = new URLSearchParams(window.location.search);
-  var requestedPlan = params.get('pakket');
-  if (['basis','zorg','groei'].includes(requestedPlan)) document.getElementById('formPakket').value = requestedPlan;
   if (params.get('contact') === 'verzonden') {
     document.getElementById('formSuccess').classList.add('visible');
     params.delete('contact');

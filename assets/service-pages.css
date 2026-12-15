@@ -49,6 +49,13 @@
 .service-note{margin-top:18px;color:#9da59f;font-size:14px}
 .paper .service-note{color:#4b554e}
 .soft .management-panel .section-kicker{color:var(--lime-deep)}
+.process-four{grid-template-columns:repeat(4,minmax(0,1fr));list-style:none;padding:0;counter-reset:process}
+.process-four li{counter-increment:process;padding:24px 24px 0 0}
+.process-four li+li{border-left:1px solid #d5d6cd;padding-inline-start:24px}
+.process-four li::before{content:counter(process,decimal-leading-zero);font-weight:700;color:var(--lime-deep)}
+.process-four h3{margin-top:18px;line-height:1.08}
+@media(max-width:900px){.process-four{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.process-four li,.process-four li+li{padding:14px 0;border:0}}
+@media(max-width:560px){.process-four{grid-template-columns:1fr;gap:6px}}
 .cta-band{display:grid;grid-template-columns:1fr auto;gap:40px;align-items:center;padding:70px max(24px,calc((100vw - 1240px)/2));background:var(--lime);color:var(--ink)}
 .cta-band h2{max-width:780px;font-size:clamp(38px,5vw,66px);line-height:1}
 .cta-band p{max-width:650px;margin-top:18px;font-size:17px}
