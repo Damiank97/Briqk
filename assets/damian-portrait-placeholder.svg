@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="500" viewBox="0 0 400 500">
+  <rect width="400" height="500" rx="18" fill="#171c19"/>
+  <rect x="18" y="18" width="364" height="464" rx="12" fill="none" stroke="#858f86" stroke-dasharray="5 6"/>
+  <path d="M170 220h60v48h-60z M170 256l19-17 13 12 10-7 18 14" fill="none" stroke="#c9f45b" stroke-width="2"/>
+  <text x="200" y="301" fill="#d2d8d2" font-family="system-ui,sans-serif" font-size="16" text-anchor="middle">[PORTRET DAMIAN]</text>
+</svg>

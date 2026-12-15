@@ -58,8 +58,13 @@
 
   function normaliseOffer(value) {
     var text = String(value || "").toLowerCase().replace(/[_-]+/g, " ");
-    if (text.indexOf("website review") !== -1) return "website_review";
-    if (text.indexOf("product review") !== -1 || text.indexOf("applicatie") !== -1) return "product_review";
+    if (text.trim() === "quickscan") return "quickscan";
+    if (/^pakket (basis|zorg|groei)$/.test(text)) return text.replace(" ", "_");
+    if (text.trim() === "pakketten") return "pakketten";
+    if (text.trim() === "beheerpakket") return "beheerpakket";
+    if (text.trim() === "redesign") return "website";
+    if (/website (review|check)/.test(text)) return "website_review";
+    if (/product review|applicatie check/.test(text) || text.indexOf("applicatie") !== -1) return "product_review";
     if (text.indexOf("ai advies") !== -1 || text.indexOf("ai verkenning") !== -1 || text.indexOf("ai kansenanalyse") !== -1 || text.indexOf("ai implementatie") !== -1) return "ai_advies";
     if (text.indexOf("website") !== -1 || text.indexOf("merk") !== -1) return "website";
     if (text.indexOf("automatis") !== -1 || text.indexOf("maatwerk") !== -1 || text.indexOf("portaal") !== -1) return "automatisering";
@@ -68,8 +73,10 @@
 
   function selectedOffer(form) {
     if (form.dataset.offer) return normaliseOffer(form.dataset.offer);
-    var checked = form.querySelector('input[name="interesse"]:checked');
-    return normaliseOffer(checked ? checked.value : "");
+    var plan = form.querySelector('[name="pakket"]');
+    if (plan && /^(basis|zorg|groei)$/.test(plan.value)) return "pakket_" + plan.value;
+    var interest = form.querySelector('select[name="interesse"], input[name="interesse"]:checked');
+    return normaliseOffer(interest ? interest.value : "");
   }
 
   function prepareFormRedirect(form) {
@@ -81,6 +88,7 @@
     url.searchParams.set("form_location", window.location.pathname);
     if (type && type.value) url.searchParams.set("company_type", type.value.slice(0, 80));
     next.value = url.toString();
+    return url;
   }
 
   function initialise() {
@@ -133,7 +141,7 @@
     }
   }
 
-  window.BriqkAnalytics = { track: track, setChoice: setChoice, getChoice: getChoice, normaliseOffer: normaliseOffer };
+  window.BriqkAnalytics = { track: track, setChoice: setChoice, getChoice: getChoice, normaliseOffer: normaliseOffer, prepareFormRedirect: prepareFormRedirect };
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", initialise);
   else initialise();
 })();
