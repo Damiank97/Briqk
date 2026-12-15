@@ -822,7 +822,6 @@
   @media(max-width: 760px) {
     .home-trust-grid { grid-template-columns: 1fr; }
     .home-portrait { max-width: 210px; }
-    .home-sector-links { flex-direction: column; align-items: start; }
     .home-paid-checks a { display: inline-block; }
   }
 </style>
@@ -1002,7 +1001,7 @@
       <ul class="plan-includes"><li>Alles uit Basis</li><li>Tot 1 uur wijzigingen per maand</li><li>Een maandrapport</li></ul>
       <a class="plan-action" href="/?pakket=zorg#contact" data-cta-offer="pakket_zorg" data-cta-location="homepage-pakketten">Kies Zorg</a>
     </article>
-    <article class="plan-card">
+    <article class="plan-card plan-card--basis">
       <div class="plan-heading"><h3>Basis</h3></div>
       <p class="plan-price">€59 <span>per maand</span></p>
       <ul class="plan-includes"><li>Technisch beheer en updates</li><li>Hosting en SSL</li><li>Back-ups en monitoring</li><li>Geen wijzigingen inbegrepen</li></ul>
@@ -1023,7 +1022,18 @@
 <section class="home-sectors" id="voor-wie" aria-labelledby="sectors-title">
   <div class="section-tag">Voor wie · regio Arnhem</div>
   <h2 class="section-title" id="sectors-title">Websites voor jouw manier van werken.</h2>
-  <nav class="home-sector-links" aria-label="Voor jouw branche"><a href="/installateurs-en-klusbedrijven">Installateurs en klusbedrijven</a><a href="/horeca-en-catering">Horeca en catering</a></nav>
+  <div class="home-sector-cards">
+    <article class="home-sector-card">
+      <h3>Installateurs en klusbedrijven</h3>
+      <p>Aanvragen via mail, telefoon en WhatsApp op één plek, zodat geen klus blijft liggen.</p>
+      <a href="/installateurs-en-klusbedrijven">Bekijk de pagina voor installateurs en klusbedrijven</a>
+    </article>
+    <article class="home-sector-card">
+      <h3>Horeca en catering</h3>
+      <p>Reserveringen en offertevragen zonder heen-en-weer gemail.</p>
+      <a href="/horeca-en-catering">Bekijk de pagina voor horeca en catering</a>
+    </article>
+  </div>
 </section>
 
 <!-- CONTACT -->
