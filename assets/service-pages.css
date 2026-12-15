@@ -47,6 +47,8 @@
 .management-options li::before{content:'—';margin-right:8px;color:var(--lime-deep)}
 .management-note{margin-top:16px;color:#626c65;font-size:13px;line-height:1.6}
 .service-note{margin-top:18px;color:#9da59f;font-size:14px}
+.paper .service-note{color:#4b554e}
+.soft .management-panel .section-kicker{color:var(--lime-deep)}
 .cta-band{display:grid;grid-template-columns:1fr auto;gap:40px;align-items:center;padding:70px max(24px,calc((100vw - 1240px)/2));background:var(--lime);color:var(--ink)}
 .cta-band h2{max-width:780px;font-size:clamp(38px,5vw,66px);line-height:1}
 .cta-band p{max-width:650px;margin-top:18px;font-size:17px}
